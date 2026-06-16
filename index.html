@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Flavored Coffee – Premium coffee shop crafting unforgettable moments, one cup at a time."
+    />
+    <title>Flavored Coffee – Wake Up To Something Special</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">
+          <span class="logo-icon">☕</span>
+          <div class="logo-text">
+            <span class="logo-name">Flavored</span>
+            <span class="logo-tagline">Wake Up To Something Special</span>
+          </div>
+        </a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#hero" class="nav-link active">Home</a>
+          <a href="#products" class="nav-link">Coffee Menu</a>
+          <a href="#about" class="nav-link">About Us</a>
+          <a href="#reservation" class="nav-link">Contact Us</a>
+        </nav>
+        <a href="#products" class="btn-nav">
+          <span class="btn-nav-icon">☕</span> Coffee Shop
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===== HERO ===== -->
+      <section class="hero" id="hero">
+        <div class="hero-container">
+          <div class="hero-left fade-up">
+            <span class="hero-eyebrow">Premium Coffee Experience</span>
+            <h1 class="hero-title">Coffee Crafted For Every <em>Moment</em></h1>
+            <p class="hero-desc">
+              Nikmati cita rasa kopi terbaik yang diracik dari biji kopi pilihan
+              dengan aroma yang kaya dan rasa yang tak terlupakan.
+            </p>
+            <a href="#products" class="btn-primary ripple">View Menu</a>
+            <div class="hero-categories">
+              <div class="cat-item" title="Espresso">
+                <div class="cat-icon">☕</div>
+                <span>Espresso</span>
+              </div>
+              <div class="cat-item" title="Latte">
+                <div class="cat-icon">🥛</div>
+                <span>Latte</span>
+              </div>
+              <div class="cat-item" title="Cold Brew">
+                <div class="cat-icon">🧊</div>
+                <span>Cold Brew</span>
+              </div>
+              <div class="cat-item" title="Cappuccino">
+                <div class="cat-icon">☁️</div>
+                <span>Cappuccino</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-right">
+            <div class="hero-img-wrap floating">
+              <div class="hero-img-glow"></div>
+              <img
+                src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&auto=format&fit=crop&q=80"
+                alt="Premium coffee cup"
+                class="hero-img"
+              />
+              <div class="hero-badge">
+                <span class="badge-num">100%</span>
+                <span class="badge-text">Arabica</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-bg-blob blob1"></div>
+        <div class="hero-bg-blob blob2"></div>
+      </section>
+
+      <!-- ===== PRODUCTS ===== -->
+      <section class="products" id="products">
+        <div class="section-container">
+          <div class="section-header fade-up">
+            <span class="section-eyebrow">Our Signature Brews</span>
+            <h2 class="section-title">Handcrafted With Love</h2>
+          </div>
+          <div class="products-grid">
+            <article class="product-card fade-up" style="--delay: 0.1s">
+              <div class="product-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=400&auto=format&fit=crop&q=80"
+                  alt="Americano"
+                  class="product-img"
+                />
+                <button class="fav-btn" aria-label="Add to favorites">♡</button>
+              </div>
+              <div class="product-body">
+                <h3 class="product-name">Americano</h3>
+                <p class="product-desc">
+                  Kopi hitam klasik dengan karakter rasa yang kuat, seimbang,
+                  dan menyegarkan.
+                </p>
+                <span class="product-info">100% Arabica Blend • 300 ml</span>
+                <div class="product-footer">
+                  <span class="product-price">$2.50</span>
+                  <button class="cart-btn ripple" aria-label="Add to cart">
+                    <span>+</span> Add
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card fade-up" style="--delay: 0.2s">
+              <div class="product-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&auto=format&fit=crop&q=80"
+                  alt="Cappuccino"
+                  class="product-img"
+                />
+                <button class="fav-btn" aria-label="Add to favorites">♡</button>
+              </div>
+              <div class="product-body">
+                <h3 class="product-name">Cappuccino</h3>
+                <p class="product-desc">
+                  Perpaduan espresso, susu, dan foam lembut yang menghadirkan
+                  rasa creamy sempurna.
+                </p>
+                <span class="product-info">Espresso • Fresh Milk • 280 ml</span>
+                <div class="product-footer">
+                  <span class="product-price">$2.50</span>
+                  <button class="cart-btn ripple" aria-label="Add to cart">
+                    <span>+</span> Add
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ABOUT ===== -->
+      <section class="about" id="about">
+        <div class="section-container about-grid">
+          <div class="about-left fade-up">
+            <div class="about-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&auto=format&fit=crop&q=80"
+                alt="Coffee brewing"
+                class="about-img"
+              />
+              <div class="about-beans">
+                <span class="bean b1">☕</span>
+                <span class="bean b2">☕</span>
+                <span class="bean b3">☕</span>
+                <span class="bean b4">☕</span>
+              </div>
+              <div class="about-price-badge">
+                <span>From</span>
+                <strong>$2.50</strong>
+              </div>
+            </div>
+          </div>
+          <div class="about-right fade-up" style="--delay: 0.2s">
+            <span class="section-eyebrow">Our Story</span>
+            <h2 class="section-title">Freshly Brewed <em>Happiness</em></h2>
+            <p class="about-desc">
+              Setiap cangkir kopi kami dibuat dengan perhatian terhadap detail,
+              menggunakan biji kopi berkualitas tinggi yang diproses secara
+              profesional untuk menghadirkan pengalaman terbaik.
+            </p>
+            <ul class="about-list">
+              <li>
+                <span class="check">✓</span> Biji kopi pilihan dari seluruh
+                nusantara
+              </li>
+              <li>
+                <span class="check">✓</span> Teknik roasting premium yang
+                terstandar
+              </li>
+              <li>
+                <span class="check">✓</span> Barista berpengalaman dan
+                bersertifikat
+              </li>
+            </ul>
+            <a href="#story" class="btn-secondary ripple">Learn More</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== STORY ===== -->
+      <section class="story" id="story">
+        <div class="story-bg"></div>
+        <div class="section-container story-inner fade-up">
+          <span class="section-eyebrow light">Our Philosophy</span>
+          <h2 class="section-title light">
+            Experience Coffee Like <em>Never Before</em>
+          </h2>
+          <p class="story-desc">
+            Kami percaya bahwa kopi bukan sekadar minuman, tetapi bagian dari
+            cerita, inspirasi, dan momen berharga setiap hari.
+          </p>
+          <p class="story-desc">
+            Dengan bahan pilihan dan teknik penyeduhan terbaik, kami
+            menghadirkan rasa autentik yang dapat dinikmati oleh semua pecinta
+            kopi.
+          </p>
+          <a href="#about" class="btn-light ripple">Learn More</a>
+        </div>
+      </section>
+
+      <!-- ===== MOBILE APP ===== -->
+      <section class="app-section" id="app">
+        <div class="section-container app-grid">
+          <div class="app-left fade-up">
+            <div class="phone-mockup">
+              <div class="phone-frame">
+                <div class="phone-screen">
+                  <div class="app-topbar">
+                    <span>☕ Flavored</span>
+                    <span class="app-notif">🔔</span>
+                  </div>
+                  <div class="app-product-card">
+                    <img
+                      src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=200&auto=format&fit=crop&q=80"
+                      alt="Coffee in app"
+                      class="app-product-img"
+                    />
+                    <div class="app-product-info">
+                      <strong>Latte Grande</strong>
+                      <span>$3.50</span>
+                    </div>
+                  </div>
+                  <div class="app-btns-row">
+                    <button class="app-mini-btn active">Hot</button>
+                    <button class="app-mini-btn">Iced</button>
+                    <button class="app-mini-btn">Blend</button>
+                  </div>
+                  <div class="app-bottom-nav">
+                    <span class="app-nav-ico active">🏠</span>
+                    <span class="app-nav-ico">☕</span>
+                    <span class="app-nav-ico">🛒</span>
+                    <span class="app-nav-ico">👤</span>
+                  </div>
+                </div>
+              </div>
+              <div class="phone-glow"></div>
+            </div>
+          </div>
+          <div class="app-right fade-up" style="--delay: 0.2s">
+            <span class="section-eyebrow">Mobile App</span>
+            <h2 class="section-title">App Available On <em>Your Device</em></h2>
+            <p class="app-desc">
+              Pesan kopi favoritmu kapan saja dan di mana saja melalui aplikasi
+              kami. Nikmati kemudahan pemesanan, promo eksklusif, dan layanan
+              yang lebih cepat langsung dari smartphone.
+            </p>
+            <div class="store-btns">
+              <a href="#" class="store-btn ripple">
+                <span class="store-icon">🍎</span>
+                <div>
+                  <small>Download on the</small>
+                  <strong>App Store</strong>
+                </div>
+              </a>
+              <a href="#" class="store-btn ripple">
+                <span class="store-icon">▶</span>
+                <div>
+                  <small>Get it on</small>
+                  <strong>Google Play</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FEATURED PRODUCT ===== -->
+      <section class="featured" id="featured">
+        <div class="section-container">
+          <div class="featured-card fade-up">
+            <div class="featured-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700&auto=format&fit=crop&q=80"
+                alt="Latte Grande"
+                class="featured-img"
+              />
+              <div class="featured-overlay"></div>
+            </div>
+            <div class="featured-body">
+              <span class="featured-tag">⭐ Featured</span>
+              <h2 class="featured-name">Latte Grande</h2>
+              <p class="featured-desc">
+                Latte premium dengan kombinasi espresso dan susu segar yang
+                menghasilkan tekstur lembut serta rasa yang kaya dan seimbang.
+              </p>
+              <div class="featured-footer">
+                <span class="featured-price">$3.50</span>
+                <div class="featured-actions">
+                  <button class="fav-btn fav-lg" aria-label="Favorite">
+                    ♡
+                  </button>
+                  <button class="btn-primary ripple">Add To Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== RESERVATION ===== -->
+      <section class="reservation" id="reservation">
+        <div class="section-container reservation-inner fade-up">
+          <div class="res-icon">🪑</div>
+          <span class="section-eyebrow">Reserve A Seat</span>
+          <h2 class="section-title">Want To Reserve <em>A Table?</em></h2>
+          <p class="res-desc">
+            Rencanakan pertemuan, bekerja, atau sekadar bersantai bersama teman
+            di tempat yang nyaman dengan suasana hangat dan pelayanan terbaik.
+          </p>
+          <a href="mailto:hello@flavored.co" class="btn-primary ripple"
+            >Contact Now</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon">☕</span>
+            <span class="logo-name">Flavored</span>
+          </div>
+          <p class="footer-tagline">Brewing Happiness In Every Cup.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram" class="social-link">📷</a>
+            <a href="#" aria-label="Twitter" class="social-link">🐦</a>
+            <a href="#" aria-label="Facebook" class="social-link">📘</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Online Ordering</a></li>
+            <li><a href="#">Table Reservation</a></li>
+            <li><a href="#">Coffee Delivery</a></li>
+            <li><a href="#">Catering Service</a></li>
+            <li><a href="#">Customer Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Address</h4>
+          <address>
+            <p>Coffee Street No. 25<br />Jakarta, Indonesia</p>
+            <p class="footer-hours">
+              Open Daily<br /><strong>08:00 AM – 10:00 PM</strong>
+            </p>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Flavored Coffee. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
